@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="images/banner.svg" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/Power_Query-0b1030?style=for-the-badge&logo=powerbi&logoColor=7b61ff" />
+  <img src="https://img.shields.io/badge/Power_Pivot-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=ff2bd6" />
+</p>
+
 # Excel for Data Analysis: From Formulas to Power Query
 
 Five progressive Excel projects that build up the core data-analyst toolkit: formatting and formulas, conditional business logic, PivotTables and what-if analysis, Power Pivot data models with DAX, and data cleaning with Power Query.
